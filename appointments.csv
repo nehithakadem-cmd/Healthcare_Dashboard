@@ -1,0 +1,13 @@
+appointment_id,patient_id,doctor_id,appointment_date,appointment_type,status,wait_time_minutes
+A00001,P001,D0001,2024-01-05,Outpatient,Completed,35
+A00002,P002,D0005,2024-01-08,Follow-up,Completed,22
+A00003,P003,D0003,2024-01-12,Diagnostic,Completed,58
+A00004,P004,D0007,2024-01-15,Emergency,Completed,12
+A00005,P005,D0004,2024-01-19,Outpatient,Cancelled,0
+A00006,P006,D0002,2024-01-23,Follow-up,No-show,0
+A00007,P007,D0006,2024-02-02,Outpatient,Completed,41
+A00008,P008,D0009,2024-02-07,Diagnostic,Completed,66
+A00009,P009,D0010,2024-02-13,Outpatient,Scheduled,18
+A00010,P010,D0011,2024-02-20,Follow-up,Completed,29
+A00011,P011,D0012,2024-03-04,Outpatient,Completed,47
+A00012,P012,D0008,2024-03-11,Outpatient,Completed,31

@@ -1,0 +1,13 @@
+doctor_id,doctor_name,specialty,centre_id,years_experience,consultation_fee
+D0001,Dr. Aarav Sharma,Cardiology,C001,18,1800
+D0002,Dr. Meera Patel,Neurology,C002,12,1500
+D0003,Dr. Rohan Singh,Oncology,C004,22,2200
+D0004,Dr. Ananya Gupta,Orthopedics,C006,15,1600
+D0005,Dr. Vikram Rao,General Medicine,C003,9,800
+D0006,Dr. Ishita Nair,Pediatrics,C005,11,900
+D0007,Dr. Arjun Mehta,Emergency Medicine,C001,20,1700
+D0008,Dr. Kavya Iyer,Dermatology,C002,7,1000
+D0009,Dr. Rahul Das,Cardiology,C004,16,1900
+D0010,Dr. Priya Menon,General Medicine,C005,13,850
+D0011,Dr. Aditya Shah,Neurology,C006,24,2100
+D0012,Dr. Neha Kapoor,Orthopedics,C001,10,1400

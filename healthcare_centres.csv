@@ -1,0 +1,7 @@
+centre_id,centre_name,centre_type,city,total_beds,icu_beds,staff_count,quality_rating
+C001,Central City Hospital,General Hospital,New Delhi,450,60,680,4.5
+C002,Riverside Medical Center,General Hospital,Mumbai,320,42,510,4.2
+C003,Green Valley Clinic,Clinic,Bengaluru,90,8,145,4.0
+C004,Northside General Hospital,General Hospital,Chennai,500,70,750,4.6
+C005,Sunrise Health Center,Clinic,Hyderabad,160,15,220,4.1
+C006,Lakeside Specialty Hospital,Specialty Hospital,Pune,280,35,430,4.4

@@ -1,0 +1,13 @@
+vaccination_id,patient_id,vaccine,dose_number,vaccination_date,vaccination_status
+V00001,P001,COVID-19,3,2023-12-12,Completed
+V00002,P002,Influenza,1,2024-01-03,Completed
+V00003,P003,Hepatitis B,2,2023-11-18,Partially Completed
+V00004,P004,Tetanus,1,2024-01-10,Completed
+V00005,P005,MMR,2,2023-10-20,Completed
+V00006,P006,COVID-19,2,2023-12-21,Due
+V00007,P007,Influenza,1,2024-02-01,Completed
+V00008,P008,COVID-19,3,2024-02-05,Completed
+V00009,P009,Hepatitis B,1,2024-02-09,Due
+V00010,P010,Tetanus,1,2024-02-15,Completed
+V00011,P011,MMR,2,2024-02-25,Completed
+V00012,P012,Influenza,1,2024-03-02,Partially Completed

@@ -1,0 +1,13 @@
+patient_id,treatment_cost,medication_cost,diagnostic_cost,insurance_provider,total_cost
+P001,42000,5500,3200,Private Insurance,50700
+P002,18500,2100,1800,Government Scheme,22400
+P003,86000,9400,7200,Private Insurance,102600
+P004,12500,1800,900,Government Scheme,15200
+P005,27300,3500,2600,Employer Insurance,33400
+P006,19800,2400,1700,Self-pay,23900
+P007,31000,4200,2800,Private Insurance,38000
+P008,64000,7600,5100,Employer Insurance,76700
+P009,16200,1900,1200,Government Scheme,19300
+P010,45800,5300,3900,Private Insurance,55000
+P011,22100,2700,2100,Self-pay,26900
+P012,34700,4100,3000,Government Scheme,41800

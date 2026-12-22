@@ -1,0 +1,541 @@
+patient_id,disease_category,age,gender,admission_date,discharge_date,length_of_stay,department,admission_type,treatment_outcome,bmi,systolic_bp,age_group
+P1101,Respiratory Conditions,43,Female,2025-01-01,2025-01-04,3,Pulmonology,Routine,Deceased,21.3,90,36-50
+P1422,Respiratory Conditions,59,Male,2025-01-01,2025-01-04,3,Pulmonology,Emergency,Recovered,27.9,135,51-65
+P1433,Hypertension,64,Female,2025-01-02,2025-01-09,7,Cardiology,Emergency,Recovered,34.9,140,51-65
+P1175,Respiratory Conditions,72,Male,2025-01-02,2025-01-05,3,Pulmonology,Routine,Recovered,18.6,90,65+
+P1274,Respiratory Conditions,73,Male,2025-01-02,2025-01-12,10,Pulmonology,Routine,Recovered,23.5,128,65+
+P1260,Diabetes,52,Male,2025-01-03,2025-01-04,1,Endocrinology,Referral,Recovered,28.1,108,51-65
+P1154,Respiratory Conditions,36,Male,2025-01-06,2025-01-12,6,Pulmonology,Referral,Recovered,21.9,119,36-50
+P1319,Diabetes,62,Male,2025-01-09,2025-01-14,5,Endocrinology,Emergency,Improved,27.8,109,51-65
+P1189,Other Conditions,41,Female,2025-01-09,2025-01-15,6,General Medicine,Emergency,Improved,27.0,163,36-50
+P1438,Hypertension,79,Female,2025-01-09,2025-01-12,3,Cardiology,Routine,Recovered,41.0,143,65+
+P1443,Respiratory Conditions,34,Male,2025-01-10,2025-01-22,12,Pulmonology,Emergency,Recovered,27.5,99,18-35
+P1069,Diabetes,46,Female,2025-01-12,2025-01-15,3,Endocrinology,Emergency,Recovered,31.5,118,36-50
+P1333,Respiratory Conditions,69,Male,2025-01-12,2025-01-20,8,Pulmonology,Emergency,Improved,24.8,148,65+
+P1534,Other Conditions,30,Female,2025-01-12,2025-01-15,3,General Medicine,Referral,Improved,23.9,125,18-35
+P1204,Hypertension,52,Male,2025-01-12,2025-01-17,5,Cardiology,Emergency,Improved,34.0,134,51-65
+P1115,Hypertension,71,Male,2025-01-13,2025-01-18,5,Cardiology,Routine,Recovered,34.5,162,65+
+P1169,Heart Conditions,66,Female,2025-01-14,2025-01-27,13,Cardiology,Routine,Recovered,27.5,117,65+
+P1408,Hypertension,92,Male,2025-01-15,2025-01-23,8,Cardiology,Routine,Recovered,28.2,163,65+
+P1532,Respiratory Conditions,60,Male,2025-01-15,2025-01-19,4,Pulmonology,Routine,Improved,22.3,97,51-65
+P1205,Diabetes,47,Female,2025-01-16,2025-01-22,6,Endocrinology,Emergency,Improved,20.8,142,36-50
+P1148,Other Conditions,49,Male,2025-01-16,2025-01-23,7,General Medicine,Routine,Recovered,25.9,145,36-50
+P1453,Other Conditions,36,Male,2025-01-16,2025-01-18,2,General Medicine,Referral,Referred,24.5,146,36-50
+P1132,Respiratory Conditions,52,Female,2025-01-16,2025-02-02,17,Pulmonology,Emergency,Improved,24.6,117,51-65
+P1043,Heart Conditions,55,Female,2025-01-19,2025-01-25,6,Cardiology,Emergency,Recovered,24.7,133,51-65
+P1138,Hypertension,60,Female,2025-01-19,2025-01-23,4,Cardiology,Routine,Recovered,26.3,141,51-65
+P1511,Hypertension,44,Male,2025-01-19,2025-01-23,4,Cardiology,Routine,Improved,33.9,142,36-50
+P1131,Hypertension,55,Female,2025-01-21,2025-01-27,6,Cardiology,Emergency,Recovered,33.6,139,51-65
+P1448,Respiratory Conditions,92,Male,2025-01-21,2025-01-29,8,Pulmonology,Emergency,Recovered,25.4,90,65+
+P1450,Diabetes,51,Female,2025-01-22,2025-01-30,8,Endocrinology,Emergency,Recovered,32.3,133,51-65
+P1254,Hypertension,75,Female,2025-01-22,2025-01-26,4,Cardiology,Emergency,Recovered,25.5,138,65+
+P1150,Other Conditions,42,Male,2025-01-23,2025-01-31,8,General Medicine,Routine,Deceased,27.2,129,36-50
+P1092,Diabetes,77,Female,2025-01-24,2025-01-29,5,Endocrinology,Referral,Recovered,34.3,135,65+
+P1199,Respiratory Conditions,95,Male,2025-01-24,2025-01-30,6,Pulmonology,Referral,Improved,27.8,172,65+
+P1001,Heart Conditions,72,Female,2025-01-26,2025-02-02,7,Cardiology,Emergency,Referred,28.5,107,65+
+P1313,Heart Conditions,70,Male,2025-01-27,2025-02-02,6,Cardiology,Emergency,Improved,24.8,130,65+
+P1393,Other Conditions,34,Male,2025-01-28,2025-02-02,5,General Medicine,Routine,Recovered,30.0,119,18-35
+P1070,Respiratory Conditions,38,Male,2025-01-28,2025-02-02,5,Pulmonology,Emergency,Recovered,32.1,134,36-50
+P1345,Other Conditions,66,Male,2025-01-31,2025-02-08,8,General Medicine,Emergency,Recovered,17.7,114,65+
+P1378,Diabetes,65,Female,2025-02-01,2025-02-03,2,Endocrinology,Emergency,Recovered,27.0,127,51-65
+P1439,Heart Conditions,62,Male,2025-02-01,2025-02-09,8,Cardiology,Routine,Improved,26.1,102,51-65
+P1330,Hypertension,49,Female,2025-02-02,2025-02-05,3,Cardiology,Emergency,Recovered,30.8,155,36-50
+P1109,Diabetes,51,Female,2025-02-02,2025-02-05,3,Endocrinology,Emergency,Recovered,29.0,116,51-65
+P1072,Diabetes,43,Male,2025-02-04,2025-02-09,5,Endocrinology,Routine,Deceased,29.8,153,36-50
+P1455,Hypertension,52,Female,2025-02-04,2025-02-08,4,Cardiology,Routine,Improved,33.4,138,51-65
+P1315,Diabetes,36,Male,2025-02-05,2025-02-07,2,Endocrinology,Emergency,Recovered,30.2,138,36-50
+P1107,Other Conditions,77,Female,2025-02-05,2025-02-13,8,General Medicine,Emergency,Improved,29.6,131,65+
+P1255,Hypertension,71,Female,2025-02-05,2025-02-08,3,Cardiology,Referral,Recovered,27.6,140,65+
+P1300,Other Conditions,71,Male,2025-02-06,2025-02-09,3,General Medicine,Referral,Recovered,24.9,117,65+
+P1469,Respiratory Conditions,53,Male,2025-02-06,2025-02-12,6,Pulmonology,Referral,Recovered,29.2,123,51-65
+P1296,Heart Conditions,49,Male,2025-02-10,2025-02-19,9,Cardiology,Routine,Improved,27.1,168,36-50
+P1227,Diabetes,40,Female,2025-02-11,2025-02-19,8,Endocrinology,Routine,Recovered,26.2,132,36-50
+P1015,Other Conditions,50,Female,2025-02-11,2025-02-14,3,General Medicine,Referral,Improved,36.0,130,36-50
+P1200,Respiratory Conditions,55,Male,2025-02-12,2025-02-14,2,Pulmonology,Emergency,Recovered,27.0,135,51-65
+P1370,Hypertension,63,Male,2025-02-13,2025-02-16,3,Cardiology,Emergency,Improved,29.0,147,51-65
+P1193,Diabetes,53,Female,2025-02-13,2025-02-19,6,Endocrinology,Routine,Recovered,26.3,153,51-65
+P1509,Other Conditions,34,Female,2025-02-13,2025-02-20,7,General Medicine,Emergency,Recovered,18.7,135,18-35
+P1497,Other Conditions,51,Male,2025-02-16,2025-02-20,4,General Medicine,Routine,Recovered,33.0,137,51-65
+P1320,Diabetes,66,Male,2025-02-16,2025-02-20,4,Endocrinology,Routine,Improved,35.0,125,65+
+P1278,Hypertension,53,Male,2025-02-16,2025-02-21,5,Cardiology,Routine,Recovered,26.9,155,51-65
+P1447,Heart Conditions,68,Female,2025-02-17,2025-03-02,13,Cardiology,Emergency,Recovered,30.7,137,65+
+P1423,Diabetes,49,Male,2025-02-17,2025-02-19,2,Endocrinology,Routine,Recovered,25.5,101,36-50
+P1063,Other Conditions,61,Female,2025-02-18,2025-02-23,5,General Medicine,Referral,Improved,30.4,111,51-65
+P1014,Heart Conditions,55,Female,2025-02-18,2025-02-26,8,Cardiology,Emergency,Recovered,15.0,120,51-65
+P1239,Hypertension,45,Female,2025-02-19,2025-02-23,4,Cardiology,Routine,Recovered,28.4,149,36-50
+P1498,Diabetes,65,Female,2025-02-21,2025-02-26,5,Endocrinology,Emergency,Recovered,18.6,112,51-65
+P1139,Diabetes,45,Female,2025-02-21,2025-02-25,4,Endocrinology,Emergency,Improved,29.2,114,36-50
+P1362,Hypertension,63,Female,2025-02-21,2025-02-22,1,Cardiology,Emergency,Recovered,32.0,130,51-65
+P1356,Respiratory Conditions,38,Male,2025-02-21,2025-02-26,5,Pulmonology,Emergency,Recovered,28.4,133,36-50
+P1336,Heart Conditions,50,Female,2025-02-24,2025-03-06,10,Cardiology,Emergency,Recovered,24.7,175,36-50
+P1079,Diabetes,42,Female,2025-02-25,2025-03-03,6,Endocrinology,Routine,Recovered,29.0,105,36-50
+P1303,Other Conditions,1,Female,2025-02-26,2025-02-27,1,General Medicine,Referral,Recovered,24.5,122,0-17
+P1326,Diabetes,47,Female,2025-02-26,2025-03-04,6,Endocrinology,Emergency,Recovered,33.8,122,36-50
+P1467,Respiratory Conditions,46,Male,2025-02-26,2025-03-02,4,Pulmonology,Routine,Recovered,33.1,104,36-50
+P1170,Other Conditions,68,Female,2025-02-27,2025-03-02,3,General Medicine,Emergency,Recovered,29.6,118,65+
+P1165,Other Conditions,35,Male,2025-02-27,2025-02-28,1,General Medicine,Emergency,Recovered,29.5,111,18-35
+P1251,Diabetes,50,Male,2025-02-28,2025-03-05,5,Endocrinology,Emergency,Improved,35.6,90,36-50
+P1404,Hypertension,76,Male,2025-03-01,2025-03-04,3,Cardiology,Routine,Deceased,29.6,138,65+
+P1463,Diabetes,36,Male,2025-03-02,2025-03-11,9,Endocrinology,Routine,Deceased,34.6,146,36-50
+P1094,Other Conditions,17,Female,2025-03-02,2025-03-12,10,General Medicine,Emergency,Recovered,23.6,138,0-17
+P1180,Hypertension,51,Male,2025-03-03,2025-03-05,2,Cardiology,Emergency,Deceased,34.1,149,51-65
+P1186,Heart Conditions,54,Male,2025-03-03,2025-03-13,10,Cardiology,Emergency,Recovered,18.4,139,51-65
+P1114,Other Conditions,28,Male,2025-03-05,2025-03-10,5,General Medicine,Routine,Improved,26.0,129,18-35
+P1256,Other Conditions,42,Female,2025-03-06,2025-03-13,7,General Medicine,Routine,Recovered,23.4,110,36-50
+P1397,Hypertension,34,Male,2025-03-06,2025-03-13,7,Cardiology,Routine,Deceased,33.2,155,18-35
+P1379,Diabetes,52,Male,2025-03-06,2025-03-09,3,Endocrinology,Emergency,Recovered,29.5,133,51-65
+P1128,Respiratory Conditions,27,Female,2025-03-08,2025-03-13,5,Pulmonology,Emergency,Recovered,17.0,150,18-35
+P1349,Hypertension,64,Male,2025-03-09,2025-03-14,5,Cardiology,Emergency,Recovered,29.4,192,51-65
+P1075,Hypertension,62,Male,2025-03-10,2025-03-14,4,Cardiology,Emergency,Recovered,25.2,130,51-65
+P1293,Hypertension,69,Female,2025-03-10,2025-03-13,3,Cardiology,Emergency,Recovered,27.2,148,65+
+P1338,Diabetes,76,Female,2025-03-11,2025-03-17,6,Endocrinology,Routine,Recovered,27.4,112,65+
+P1518,Heart Conditions,60,Male,2025-03-12,2025-03-18,6,Cardiology,Emergency,Recovered,18.6,122,51-65
+P1535,Hypertension,54,Female,2025-03-12,2025-03-15,3,Cardiology,Emergency,Recovered,27.2,149,51-65
+P1198,Other Conditions,14,Male,2025-03-13,2025-03-16,3,General Medicine,Emergency,Recovered,33.2,124,0-17
+P1481,Diabetes,61,Male,2025-03-13,2025-03-14,1,Endocrinology,Routine,Improved,22.3,90,51-65
+P1088,Heart Conditions,65,Male,2025-03-13,2025-03-19,6,Cardiology,Routine,Recovered,16.0,152,51-65
+P1213,Hypertension,60,Male,2025-03-13,2025-03-17,4,Cardiology,Emergency,Deceased,31.6,168,51-65
+P1258,Hypertension,46,Male,2025-03-13,2025-03-21,8,Cardiology,Emergency,Improved,29.5,141,36-50
+P1420,Respiratory Conditions,43,Female,2025-03-14,2025-03-22,8,Pulmonology,Routine,Recovered,19.9,112,36-50
+P1062,Other Conditions,55,Male,2025-03-14,2025-03-15,1,General Medicine,Referral,Recovered,23.8,128,51-65
+P1318,Diabetes,43,Male,2025-03-14,2025-03-17,3,Endocrinology,Emergency,Improved,24.9,136,36-50
+P1021,Diabetes,33,Female,2025-03-15,2025-03-22,7,Endocrinology,Emergency,Improved,30.3,165,18-35
+P1386,Hypertension,58,Male,2025-03-15,2025-03-20,5,Cardiology,Emergency,Recovered,29.1,109,51-65
+P1046,Other Conditions,44,Male,2025-03-15,2025-03-19,4,General Medicine,Emergency,Recovered,29.5,143,36-50
+P1307,Respiratory Conditions,64,Male,2025-03-16,2025-03-22,6,Pulmonology,Emergency,Improved,24.8,144,51-65
+P1475,Hypertension,57,Male,2025-03-17,2025-03-19,2,Cardiology,Emergency,Recovered,29.3,127,51-65
+P1459,Heart Conditions,58,Female,2025-03-18,2025-03-24,6,Cardiology,Routine,Recovered,28.6,140,51-65
+P1482,Hypertension,65,Male,2025-03-18,2025-03-23,5,Cardiology,Routine,Recovered,31.2,121,51-65
+P1406,Hypertension,72,Male,2025-03-19,2025-03-23,4,Cardiology,Referral,Recovered,28.9,137,65+
+P1190,Diabetes,52,Female,2025-03-20,2025-03-23,3,Endocrinology,Routine,Referred,30.4,137,51-65
+P1490,Respiratory Conditions,21,Male,2025-03-21,2025-03-28,7,Pulmonology,Routine,Recovered,26.8,133,18-35
+P1295,Other Conditions,58,Male,2025-03-22,2025-03-25,3,General Medicine,Routine,Recovered,25.1,155,51-65
+P1529,Hypertension,40,Male,2025-03-22,2025-03-25,3,Cardiology,Emergency,Improved,25.1,138,36-50
+P1224,Other Conditions,39,Female,2025-03-23,2025-04-03,11,General Medicine,Emergency,Recovered,26.6,119,36-50
+P1484,Diabetes,40,Female,2025-03-24,2025-03-27,3,Endocrinology,Referral,Deceased,26.9,132,36-50
+P1082,Heart Conditions,83,Female,2025-03-24,2025-03-29,5,Cardiology,Routine,Improved,22.3,137,65+
+P1217,Diabetes,81,Male,2025-03-24,2025-03-31,7,Endocrinology,Referral,Improved,25.6,142,65+
+P1031,Hypertension,49,Female,2025-03-24,2025-03-27,3,Cardiology,Referral,Recovered,30.5,157,36-50
+P1429,Hypertension,58,Female,2025-03-25,2025-04-04,10,Cardiology,Emergency,Recovered,35.4,146,51-65
+P1358,Hypertension,33,Male,2025-03-27,2025-04-01,5,Cardiology,Routine,Recovered,27.8,138,18-35
+P1208,Diabetes,60,Female,2025-03-27,2025-03-31,4,Endocrinology,Emergency,Recovered,33.2,128,51-65
+P1091,Heart Conditions,66,Male,2025-03-28,2025-04-04,7,Cardiology,Routine,Improved,22.0,117,65+
+P1098,Hypertension,51,Male,2025-03-28,2025-04-04,7,Cardiology,Routine,Recovered,26.1,143,51-65
+P1507,Other Conditions,44,Female,2025-03-30,2025-04-05,6,General Medicine,Emergency,Recovered,25.5,130,36-50
+P1442,Heart Conditions,46,Male,2025-03-31,2025-04-09,9,Cardiology,Referral,Improved,30.5,114,36-50
+P1212,Hypertension,59,Male,2025-03-31,2025-04-02,2,Cardiology,Routine,Recovered,27.0,154,51-65
+P1017,Heart Conditions,52,Female,2025-03-31,2025-04-06,6,Cardiology,Referral,Deceased,23.8,147,51-65
+P1146,Other Conditions,36,Female,2025-04-01,2025-04-05,4,General Medicine,Emergency,Recovered,25.0,141,36-50
+P1219,Hypertension,59,Female,2025-04-01,2025-04-04,3,Cardiology,Emergency,Improved,23.3,156,51-65
+P1339,Respiratory Conditions,51,Female,2025-04-01,2025-04-04,3,Pulmonology,Referral,Improved,32.7,121,51-65
+P1286,Other Conditions,64,Male,2025-04-02,2025-04-07,5,General Medicine,Routine,Improved,22.1,117,51-65
+P1281,Other Conditions,68,Male,2025-04-03,2025-04-05,2,General Medicine,Emergency,Recovered,27.2,96,65+
+P1104,Hypertension,52,Female,2025-04-03,2025-04-05,2,Cardiology,Routine,Recovered,22.2,164,51-65
+P1456,Hypertension,43,Male,2025-04-03,2025-04-07,4,Cardiology,Routine,Recovered,30.1,146,36-50
+P1499,Heart Conditions,67,Female,2025-04-05,2025-04-13,8,Cardiology,Emergency,Recovered,25.5,151,65+
+P1458,Hypertension,78,Male,2025-04-05,2025-04-10,5,Cardiology,Emergency,Improved,28.0,152,65+
+P1163,Other Conditions,38,Male,2025-04-06,2025-04-10,4,General Medicine,Emergency,Improved,24.0,140,36-50
+P1476,Respiratory Conditions,52,Male,2025-04-06,2025-04-11,5,Pulmonology,Routine,Recovered,20.4,131,51-65
+P1405,Hypertension,70,Male,2025-04-07,2025-04-13,6,Cardiology,Emergency,Recovered,25.1,168,65+
+P1187,Respiratory Conditions,6,Male,2025-04-07,2025-04-15,8,Pulmonology,Routine,Recovered,30.2,125,0-17
+P1085,Hypertension,44,Male,2025-04-07,2025-04-13,6,Cardiology,Emergency,Recovered,22.3,127,36-50
+P1444,Hypertension,55,Male,2025-04-08,2025-04-16,8,Cardiology,Emergency,Recovered,18.3,139,51-65
+P1126,Diabetes,52,Male,2025-04-08,2025-04-14,6,Endocrinology,Routine,Recovered,21.8,126,51-65
+P1390,Heart Conditions,48,Male,2025-04-08,2025-04-17,9,Cardiology,Routine,Improved,26.8,144,36-50
+P1153,Other Conditions,14,Male,2025-04-09,2025-04-10,1,General Medicine,Referral,Recovered,25.0,158,0-17
+P1035,Diabetes,40,Male,2025-04-10,2025-04-15,5,Endocrinology,Referral,Recovered,28.2,137,36-50
+P1489,Respiratory Conditions,17,Female,2025-04-11,2025-04-16,5,Pulmonology,Emergency,Recovered,31.3,90,0-17
+P1360,Hypertension,47,Male,2025-04-11,2025-04-17,6,Cardiology,Referral,Improved,27.7,172,36-50
+P1259,Hypertension,39,Female,2025-04-11,2025-04-15,4,Cardiology,Emergency,Referred,23.8,148,36-50
+P1428,Diabetes,63,Female,2025-04-13,2025-04-23,10,Endocrinology,Routine,Recovered,29.6,141,51-65
+P1210,Other Conditions,35,Female,2025-04-13,2025-04-18,5,General Medicine,Emergency,Improved,29.9,115,18-35
+P1053,Hypertension,73,Male,2025-04-14,2025-04-18,4,Cardiology,Emergency,Recovered,35.4,163,65+
+P1465,Heart Conditions,67,Female,2025-04-15,2025-04-21,6,Cardiology,Routine,Improved,20.6,138,65+
+P1027,Heart Conditions,61,Female,2025-04-15,2025-04-21,6,Cardiology,Emergency,Improved,27.6,134,51-65
+P1025,Other Conditions,27,Male,2025-04-16,2025-04-20,4,General Medicine,Emergency,Improved,31.7,147,18-35
+P1226,Respiratory Conditions,18,Female,2025-04-16,2025-04-20,4,Pulmonology,Emergency,Recovered,31.3,133,18-35
+P1510,Hypertension,49,Female,2025-04-16,2025-04-22,6,Cardiology,Emergency,Recovered,31.5,140,36-50
+P1028,Diabetes,50,Female,2025-04-16,2025-04-24,8,Endocrinology,Routine,Improved,25.8,106,36-50
+P1033,Hypertension,76,Male,2025-04-16,2025-04-24,8,Cardiology,Referral,Improved,24.5,142,65+
+P1492,Diabetes,54,Female,2025-04-18,2025-04-22,4,Endocrinology,Routine,Improved,30.7,108,51-65
+P1513,Respiratory Conditions,42,Female,2025-04-18,2025-04-27,9,Pulmonology,Routine,Referred,25.9,108,36-50
+P1016,Heart Conditions,56,Male,2025-04-19,2025-04-28,9,Cardiology,Routine,Referred,28.7,103,51-65
+P1051,Respiratory Conditions,19,Male,2025-04-19,2025-04-29,10,Pulmonology,Emergency,Recovered,20.4,120,18-35
+P1505,Hypertension,80,Female,2025-04-19,2025-04-24,5,Cardiology,Emergency,Deceased,29.6,138,65+
+P1521,Other Conditions,62,Female,2025-04-19,2025-04-22,3,General Medicine,Routine,Recovered,24.5,139,51-65
+P1192,Hypertension,50,Male,2025-04-20,2025-04-21,1,Cardiology,Routine,Deceased,26.0,180,36-50
+P1335,Other Conditions,36,Male,2025-04-20,2025-04-25,5,General Medicine,Routine,Recovered,23.8,124,36-50
+P1061,Diabetes,49,Male,2025-04-21,2025-04-26,5,Endocrinology,Routine,Improved,28.3,153,36-50
+P1403,Diabetes,71,Female,2025-04-21,2025-04-25,4,Endocrinology,Routine,Improved,26.5,110,65+
+P1515,Respiratory Conditions,51,Male,2025-04-22,2025-04-25,3,Pulmonology,Routine,Recovered,21.4,118,51-65
+P1262,Diabetes,74,Female,2025-04-22,2025-04-28,6,Endocrinology,Referral,Improved,37.0,133,65+
+P1432,Hypertension,57,Male,2025-04-22,2025-04-30,8,Cardiology,Referral,Improved,31.6,146,51-65
+P1071,Other Conditions,56,Male,2025-04-24,2025-04-29,5,General Medicine,Emergency,Recovered,25.6,118,51-65
+P1097,Respiratory Conditions,55,Male,2025-04-25,2025-04-30,5,Pulmonology,Routine,Recovered,22.2,136,51-65
+P1493,Diabetes,60,Female,2025-04-25,2025-04-29,4,Endocrinology,Referral,Recovered,30.2,118,51-65
+P1401,Heart Conditions,69,Male,2025-04-26,2025-05-01,5,Cardiology,Routine,Recovered,30.1,131,65+
+P1321,Diabetes,52,Female,2025-04-29,2025-05-04,5,Endocrinology,Emergency,Recovered,31.0,123,51-65
+P1282,Other Conditions,71,Female,2025-05-02,2025-05-08,6,General Medicine,Routine,Improved,25.3,114,65+
+P1102,Other Conditions,33,Male,2025-05-02,2025-05-10,8,General Medicine,Emergency,Recovered,25.1,115,18-35
+P1323,Other Conditions,30,Female,2025-05-02,2025-05-08,6,General Medicine,Routine,Recovered,34.3,151,18-35
+P1292,Heart Conditions,68,Female,2025-05-03,2025-05-08,5,Cardiology,Routine,Recovered,18.2,95,65+
+P1159,Hypertension,48,Female,2025-05-03,2025-05-04,1,Cardiology,Referral,Recovered,32.4,137,36-50
+P1222,Respiratory Conditions,1,Male,2025-05-04,2025-05-10,6,Pulmonology,Routine,Referred,29.4,117,0-17
+P1412,Heart Conditions,74,Male,2025-05-05,2025-05-13,8,Cardiology,Emergency,Recovered,23.8,115,65+
+P1050,Heart Conditions,62,Female,2025-05-06,2025-05-11,5,Cardiology,Routine,Referred,18.8,119,51-65
+P1060,Heart Conditions,62,Male,2025-05-06,2025-05-16,10,Cardiology,Referral,Recovered,33.0,140,51-65
+P1501,Heart Conditions,54,Female,2025-05-07,2025-05-16,9,Cardiology,Routine,Referred,26.9,130,51-65
+P1066,Heart Conditions,50,Female,2025-05-07,2025-05-15,8,Cardiology,Routine,Improved,26.2,116,36-50
+P1440,Hypertension,58,Male,2025-05-08,2025-05-11,3,Cardiology,Routine,Recovered,39.1,164,51-65
+P1538,Hypertension,58,Male,2025-05-09,2025-05-13,4,Cardiology,Routine,Recovered,26.4,149,51-65
+P1044,Other Conditions,37,Female,2025-05-09,2025-05-11,2,General Medicine,Routine,Recovered,24.1,125,36-50
+P1353,Diabetes,68,Male,2025-05-10,2025-05-15,5,Endocrinology,Referral,Recovered,28.4,151,65+
+P1416,Diabetes,76,Female,2025-05-13,2025-05-20,7,Endocrinology,Routine,Improved,25.7,117,65+
+P1478,Other Conditions,72,Male,2025-05-14,2025-05-23,9,General Medicine,Routine,Recovered,21.6,130,65+
+P1337,Diabetes,67,Male,2025-05-16,2025-05-20,4,Endocrinology,Routine,Recovered,15.7,119,65+
+P1414,Diabetes,51,Male,2025-05-16,2025-05-18,2,Endocrinology,Referral,Improved,19.3,125,51-65
+P1056,Hypertension,61,Female,2025-05-16,2025-05-19,3,Cardiology,Routine,Recovered,27.5,191,51-65
+P1468,Heart Conditions,61,Male,2025-05-17,2025-05-26,9,Cardiology,Emergency,Recovered,27.7,113,51-65
+P1399,Other Conditions,32,Male,2025-05-18,2025-05-21,3,General Medicine,Emergency,Recovered,23.0,130,18-35
+P1064,Hypertension,62,Female,2025-05-19,2025-05-21,2,Cardiology,Emergency,Improved,28.6,139,51-65
+P1160,Diabetes,58,Male,2025-05-20,2025-05-25,5,Endocrinology,Routine,Recovered,35.0,127,51-65
+P1156,Hypertension,60,Female,2025-05-20,2025-05-23,3,Cardiology,Emergency,Improved,29.9,122,51-65
+P1147,Respiratory Conditions,18,Male,2025-05-21,2025-05-25,4,Pulmonology,Emergency,Recovered,24.4,123,18-35
+P1158,Diabetes,49,Male,2025-05-22,2025-05-25,3,Endocrinology,Emergency,Recovered,29.8,147,36-50
+P1011,Respiratory Conditions,55,Male,2025-05-24,2025-05-31,7,Pulmonology,Emergency,Improved,23.9,95,51-65
+P1437,Hypertension,61,Male,2025-05-25,2025-05-26,1,Cardiology,Routine,Improved,22.9,161,51-65
+P1283,Other Conditions,19,Male,2025-05-25,2025-05-28,3,General Medicine,Emergency,Improved,23.9,127,18-35
+P1236,Hypertension,68,Female,2025-05-25,2025-05-29,4,Cardiology,Routine,Recovered,29.2,135,65+
+P1325,Hypertension,87,Female,2025-05-25,2025-05-27,2,Cardiology,Routine,Recovered,31.5,151,65+
+P1288,Heart Conditions,58,Female,2025-05-26,2025-06-03,8,Cardiology,Referral,Improved,28.4,117,51-65
+P1257,Hypertension,56,Male,2025-05-26,2025-05-30,4,Cardiology,Referral,Recovered,32.4,135,51-65
+P1279,Hypertension,64,Male,2025-05-27,2025-06-01,5,Cardiology,Emergency,Improved,28.3,128,51-65
+P1368,Heart Conditions,46,Male,2025-05-27,2025-05-30,3,Cardiology,Routine,Improved,23.6,124,36-50
+P1316,Hypertension,48,Female,2025-05-28,2025-05-31,3,Cardiology,Emergency,Recovered,34.2,131,36-50
+P1470,Hypertension,56,Female,2025-05-28,2025-05-30,2,Cardiology,Emergency,Improved,27.0,149,51-65
+P1162,Diabetes,46,Female,2025-05-29,2025-05-30,1,Endocrinology,Referral,Recovered,28.1,110,36-50
+P1502,Diabetes,40,Female,2025-05-30,2025-06-01,2,Endocrinology,Emergency,Recovered,34.4,132,36-50
+P1086,Hypertension,65,Female,2025-05-30,2025-06-01,2,Cardiology,Referral,Recovered,25.2,130,51-65
+P1485,Other Conditions,45,Female,2025-05-30,2025-06-04,5,General Medicine,Routine,Referred,26.6,159,36-50
+P1285,Heart Conditions,51,Male,2025-05-30,2025-06-10,11,Cardiology,Routine,Improved,21.3,136,51-65
+P1418,Hypertension,50,Male,2025-05-31,2025-06-07,7,Cardiology,Emergency,Recovered,26.5,159,36-50
+P1145,Hypertension,45,Female,2025-05-31,2025-06-03,3,Cardiology,Routine,Recovered,27.6,167,36-50
+P1374,Other Conditions,13,Male,2025-06-01,2025-06-03,2,General Medicine,Routine,Recovered,18.3,138,0-17
+P1346,Respiratory Conditions,19,Male,2025-06-03,2025-06-07,4,Pulmonology,Emergency,Deceased,26.6,133,18-35
+P1248,Heart Conditions,44,Male,2025-06-06,2025-06-14,8,Cardiology,Emergency,Referred,19.6,142,36-50
+P1400,Respiratory Conditions,54,Male,2025-06-06,2025-06-10,4,Pulmonology,Routine,Referred,25.0,128,51-65
+P1519,Hypertension,41,Female,2025-06-06,2025-06-12,6,Cardiology,Referral,Recovered,20.9,135,36-50
+P1381,Diabetes,29,Male,2025-06-07,2025-06-14,7,Endocrinology,Routine,Recovered,30.4,143,18-35
+P1451,Respiratory Conditions,25,Female,2025-06-07,2025-06-15,8,Pulmonology,Routine,Recovered,24.2,104,18-35
+P1057,Hypertension,47,Male,2025-06-07,2025-06-10,3,Cardiology,Referral,Recovered,24.4,162,36-50
+P1214,Diabetes,67,Female,2025-06-09,2025-06-15,6,Endocrinology,Referral,Improved,28.3,158,65+
+P1191,Respiratory Conditions,50,Male,2025-06-09,2025-06-12,3,Pulmonology,Routine,Recovered,26.1,127,36-50
+P1100,Diabetes,36,Female,2025-06-09,2025-06-19,10,Endocrinology,Routine,Referred,23.5,131,36-50
+P1203,Diabetes,46,Female,2025-06-10,2025-06-14,4,Endocrinology,Routine,Improved,32.8,159,36-50
+P1417,Hypertension,62,Female,2025-06-11,2025-06-15,4,Cardiology,Emergency,Recovered,29.3,149,51-65
+P1197,Heart Conditions,61,Female,2025-06-11,2025-06-21,10,Cardiology,Emergency,Recovered,24.4,131,51-65
+P1042,Respiratory Conditions,51,Male,2025-06-11,2025-06-23,12,Pulmonology,Referral,Recovered,30.4,129,51-65
+P1245,Diabetes,55,Male,2025-06-11,2025-06-13,2,Endocrinology,Emergency,Recovered,30.7,115,51-65
+P1095,Diabetes,41,Female,2025-06-12,2025-06-15,3,Endocrinology,Emergency,Recovered,25.0,164,36-50
+P1237,Heart Conditions,76,Female,2025-06-12,2025-06-20,8,Cardiology,Emergency,Referred,26.5,151,65+
+P1524,Heart Conditions,51,Female,2025-06-13,2025-06-20,7,Cardiology,Routine,Recovered,29.2,129,51-65
+P1172,Diabetes,72,Male,2025-06-14,2025-06-27,13,Endocrinology,Emergency,Recovered,29.4,147,65+
+P1020,Diabetes,45,Male,2025-06-14,2025-06-17,3,Endocrinology,Routine,Referred,37.4,114,36-50
+P1240,Heart Conditions,59,Male,2025-06-15,2025-06-25,10,Cardiology,Emergency,Recovered,24.8,122,51-65
+P1129,Diabetes,52,Female,2025-06-16,2025-06-21,5,Endocrinology,Emergency,Referred,24.8,114,51-65
+P1371,Diabetes,56,Male,2025-06-17,2025-06-24,7,Endocrinology,Routine,Recovered,29.3,107,51-65
+P1454,Diabetes,72,Male,2025-06-18,2025-06-25,7,Endocrinology,Emergency,Improved,32.1,135,65+
+P1140,Other Conditions,57,Female,2025-06-18,2025-06-26,8,General Medicine,Routine,Improved,24.4,158,51-65
+P1207,Other Conditions,18,Male,2025-06-19,2025-06-20,1,General Medicine,Routine,Recovered,29.3,168,18-35
+P1531,Hypertension,68,Male,2025-06-19,2025-06-23,4,Cardiology,Routine,Deceased,28.2,136,65+
+P1290,Hypertension,47,Female,2025-06-20,2025-06-25,5,Cardiology,Emergency,Improved,30.3,169,36-50
+P1491,Diabetes,46,Male,2025-06-20,2025-06-26,6,Endocrinology,Routine,Improved,29.4,114,36-50
+P1037,Diabetes,86,Male,2025-06-21,2025-06-27,6,Endocrinology,Routine,Recovered,25.9,142,65+
+P1185,Diabetes,55,Female,2025-06-21,2025-06-27,6,Endocrinology,Referral,Improved,27.5,150,51-65
+P1134,Heart Conditions,68,Female,2025-06-22,2025-07-01,9,Cardiology,Routine,Recovered,20.5,144,65+
+P1218,Hypertension,77,Female,2025-06-22,2025-06-25,3,Cardiology,Emergency,Recovered,25.6,128,65+
+P1078,Other Conditions,37,Female,2025-06-22,2025-06-25,3,General Medicine,Routine,Recovered,24.2,140,36-50
+P1539,Diabetes,44,Female,2025-06-23,2025-06-28,5,Endocrinology,Emergency,Improved,31.5,132,36-50
+P1090,Heart Conditions,85,Male,2025-06-24,2025-07-03,9,Cardiology,Emergency,Improved,21.0,122,65+
+P1275,Hypertension,54,Male,2025-06-24,2025-06-28,4,Cardiology,Routine,Recovered,30.1,118,51-65
+P1424,Other Conditions,41,Male,2025-06-24,2025-06-28,4,General Medicine,Referral,Recovered,19.6,155,36-50
+P1266,Other Conditions,42,Male,2025-06-29,2025-07-01,2,General Medicine,Routine,Recovered,32.0,129,36-50
+P1019,Hypertension,49,Female,2025-06-30,2025-07-03,3,Cardiology,Referral,Recovered,33.8,127,36-50
+P1528,Respiratory Conditions,44,Male,2025-07-02,2025-07-07,5,Pulmonology,Routine,Improved,27.5,128,36-50
+P1206,Diabetes,36,Male,2025-07-02,2025-07-09,7,Endocrinology,Emergency,Recovered,20.4,126,36-50
+P1350,Hypertension,69,Female,2025-07-03,2025-07-06,3,Cardiology,Routine,Recovered,22.8,137,65+
+P1396,Hypertension,53,Male,2025-07-04,2025-07-06,2,Cardiology,Emergency,Recovered,32.4,161,51-65
+P1261,Heart Conditions,63,Male,2025-07-04,2025-07-16,12,Cardiology,Routine,Improved,21.9,97,51-65
+P1032,Other Conditions,41,Male,2025-07-05,2025-07-06,1,General Medicine,Emergency,Improved,18.7,115,36-50
+P1530,Respiratory Conditions,68,Female,2025-07-05,2025-07-16,11,Pulmonology,Emergency,Recovered,29.8,133,65+
+P1494,Respiratory Conditions,40,Female,2025-07-07,2025-07-10,3,Pulmonology,Emergency,Recovered,31.2,154,36-50
+P1384,Other Conditions,17,Female,2025-07-07,2025-07-10,3,General Medicine,Emergency,Recovered,30.3,133,0-17
+P1243,Other Conditions,41,Male,2025-07-07,2025-07-14,7,General Medicine,Routine,Recovered,23.0,125,36-50
+P1413,Other Conditions,55,Male,2025-07-07,2025-07-12,5,General Medicine,Routine,Recovered,24.3,116,51-65
+P1234,Other Conditions,28,Male,2025-07-08,2025-07-14,6,General Medicine,Referral,Improved,28.4,150,18-35
+P1305,Hypertension,57,Male,2025-07-09,2025-07-12,3,Cardiology,Emergency,Improved,33.6,160,51-65
+P1130,Other Conditions,77,Male,2025-07-09,2025-07-15,6,General Medicine,Routine,Deceased,22.5,125,65+
+P1118,Respiratory Conditions,76,Male,2025-07-10,2025-07-19,9,Pulmonology,Referral,Recovered,29.4,148,65+
+P1297,Hypertension,63,Male,2025-07-10,2025-07-11,1,Cardiology,Referral,Improved,26.0,128,51-65
+P1270,Other Conditions,40,Male,2025-07-11,2025-07-17,6,General Medicine,Emergency,Recovered,30.5,152,36-50
+P1287,Heart Conditions,86,Male,2025-07-11,2025-07-16,5,Cardiology,Routine,Recovered,27.4,110,65+
+P1324,Other Conditions,15,Male,2025-07-11,2025-07-16,5,General Medicine,Routine,Improved,21.9,131,0-17
+P1365,Hypertension,53,Female,2025-07-12,2025-07-16,4,Cardiology,Referral,Recovered,28.9,141,51-65
+P1242,Respiratory Conditions,1,Female,2025-07-13,2025-07-22,9,Pulmonology,Routine,Recovered,37.7,134,0-17
+P1113,Heart Conditions,32,Female,2025-07-13,2025-07-20,7,Cardiology,Emergency,Deceased,30.1,96,18-35
+P1093,Respiratory Conditions,51,Male,2025-07-15,2025-07-21,6,Pulmonology,Emergency,Recovered,21.7,139,51-65
+P1081,Heart Conditions,50,Male,2025-07-18,2025-07-23,5,Cardiology,Routine,Improved,20.5,121,36-50
+P1367,Other Conditions,22,Male,2025-07-20,2025-07-28,8,General Medicine,Emergency,Improved,27.5,156,18-35
+P1000,Diabetes,55,Female,2025-07-22,2025-07-25,3,Endocrinology,Referral,Referred,33.3,110,51-65
+P1151,Other Conditions,41,Female,2025-07-22,2025-07-27,5,General Medicine,Emergency,Recovered,21.8,148,36-50
+P1108,Diabetes,55,Female,2025-07-22,2025-07-28,6,Endocrinology,Emergency,Recovered,21.1,133,51-65
+P1228,Hypertension,43,Female,2025-07-23,2025-07-27,4,Cardiology,Routine,Recovered,18.5,151,36-50
+P1080,Diabetes,63,Male,2025-07-23,2025-07-31,8,Endocrinology,Routine,Improved,33.4,119,51-65
+P1096,Diabetes,39,Female,2025-07-24,2025-07-26,2,Endocrinology,Emergency,Improved,25.3,119,36-50
+P1024,Other Conditions,40,Male,2025-07-25,2025-07-28,3,General Medicine,Referral,Recovered,25.8,124,36-50
+P1263,Hypertension,65,Male,2025-07-25,2025-07-27,2,Cardiology,Routine,Recovered,22.8,132,51-65
+P1376,Respiratory Conditions,43,Male,2025-07-25,2025-07-30,5,Pulmonology,Emergency,Recovered,23.0,144,36-50
+P1077,Respiratory Conditions,69,Female,2025-07-26,2025-07-29,3,Pulmonology,Referral,Improved,27.3,124,65+
+P1009,Diabetes,78,Female,2025-07-26,2025-07-29,3,Endocrinology,Emergency,Recovered,43.3,141,65+
+P1264,Heart Conditions,80,Male,2025-07-26,2025-07-28,2,Cardiology,Emergency,Referred,23.8,137,65+
+P1525,Other Conditions,37,Female,2025-07-27,2025-07-30,3,General Medicine,Routine,Recovered,18.8,125,36-50
+P1419,Diabetes,54,Female,2025-07-27,2025-07-30,3,Endocrinology,Referral,Recovered,24.1,125,51-65
+P1273,Hypertension,65,Male,2025-07-28,2025-07-29,1,Cardiology,Routine,Recovered,24.5,152,51-65
+P1363,Respiratory Conditions,34,Male,2025-07-28,2025-08-07,10,Pulmonology,Routine,Recovered,26.4,143,18-35
+P1516,Respiratory Conditions,60,Male,2025-07-28,2025-07-31,3,Pulmonology,Emergency,Recovered,26.9,114,51-65
+P1348,Respiratory Conditions,42,Male,2025-07-30,2025-08-02,3,Pulmonology,Routine,Recovered,25.4,98,36-50
+P1022,Respiratory Conditions,53,Female,2025-07-30,2025-08-07,8,Pulmonology,Routine,Recovered,24.9,122,51-65
+P1133,Respiratory Conditions,43,Male,2025-07-30,2025-08-03,4,Pulmonology,Referral,Recovered,25.2,156,36-50
+P1312,Diabetes,67,Female,2025-07-31,2025-08-07,7,Endocrinology,Emergency,Recovered,28.9,91,65+
+P1343,Respiratory Conditions,29,Male,2025-07-31,2025-08-06,6,Pulmonology,Emergency,Recovered,21.6,125,18-35
+P1004,Hypertension,39,Male,2025-08-01,2025-08-03,2,Cardiology,Emergency,Deceased,37.7,121,36-50
+P1522,Other Conditions,67,Male,2025-08-01,2025-08-05,4,General Medicine,Emergency,Improved,23.0,127,65+
+P1304,Other Conditions,37,Male,2025-08-03,2025-08-05,2,General Medicine,Emergency,Referred,31.5,120,36-50
+P1196,Heart Conditions,59,Male,2025-08-04,2025-08-10,6,Cardiology,Referral,Referred,32.1,115,51-65
+P1421,Other Conditions,33,Male,2025-08-08,2025-08-09,1,General Medicine,Routine,Improved,28.8,132,18-35
+P1045,Heart Conditions,54,Female,2025-08-09,2025-08-17,8,Cardiology,Routine,Improved,28.2,112,51-65
+P1341,Other Conditions,1,Male,2025-08-09,2025-08-12,3,General Medicine,Routine,Recovered,28.1,99,0-17
+P1223,Other Conditions,69,Male,2025-08-10,2025-08-16,6,General Medicine,Routine,Recovered,27.3,161,65+
+P1055,Hypertension,56,Male,2025-08-10,2025-08-15,5,Cardiology,Referral,Improved,30.9,136,51-65
+P1177,Respiratory Conditions,1,Male,2025-08-10,2025-08-17,7,Pulmonology,Routine,Recovered,28.6,107,0-17
+P1117,Heart Conditions,67,Female,2025-08-12,2025-08-23,11,Cardiology,Referral,Deceased,21.9,140,65+
+P1533,Heart Conditions,63,Male,2025-08-12,2025-08-17,5,Cardiology,Emergency,Deceased,30.9,112,51-65
+P1382,Heart Conditions,72,Female,2025-08-14,2025-08-23,9,Cardiology,Referral,Recovered,22.5,130,65+
+P1048,Respiratory Conditions,21,Male,2025-08-14,2025-08-21,7,Pulmonology,Emergency,Recovered,36.0,102,18-35
+P1225,Hypertension,46,Female,2025-08-14,2025-08-18,4,Cardiology,Referral,Recovered,20.5,168,36-50
+P1289,Other Conditions,35,Male,2025-08-17,2025-08-21,4,General Medicine,Referral,Recovered,28.7,155,18-35
+P1058,Diabetes,39,Male,2025-08-17,2025-08-24,7,Endocrinology,Emergency,Recovered,27.9,99,36-50
+P1076,Diabetes,64,Male,2025-08-19,2025-08-28,9,Endocrinology,Routine,Recovered,34.2,137,51-65
+P1179,Diabetes,39,Male,2025-08-19,2025-08-24,5,Endocrinology,Emergency,Recovered,34.7,111,36-50
+P1483,Diabetes,36,Male,2025-08-20,2025-08-25,5,Endocrinology,Emergency,Recovered,24.5,139,36-50
+P1040,Hypertension,61,Female,2025-08-21,2025-08-28,7,Cardiology,Routine,Recovered,27.0,151,51-65
+P1110,Other Conditions,49,Male,2025-08-21,2025-08-23,2,General Medicine,Routine,Recovered,23.5,143,36-50
+P1328,Heart Conditions,72,Female,2025-08-21,2025-08-28,7,Cardiology,Emergency,Referred,22.8,135,65+
+P1388,Hypertension,58,Female,2025-08-22,2025-08-29,7,Cardiology,Emergency,Recovered,28.7,142,51-65
+P1083,Hypertension,60,Male,2025-08-23,2025-08-26,3,Cardiology,Routine,Improved,29.4,157,51-65
+P1366,Other Conditions,23,Female,2025-08-24,2025-08-29,5,General Medicine,Routine,Recovered,27.8,117,18-35
+P1267,Respiratory Conditions,26,Male,2025-08-24,2025-09-01,8,Pulmonology,Referral,Improved,21.4,143,18-35
+P1229,Diabetes,50,Female,2025-08-24,2025-08-27,3,Endocrinology,Emergency,Recovered,28.4,106,36-50
+P1181,Respiratory Conditions,66,Male,2025-08-24,2025-08-29,5,Pulmonology,Routine,Improved,27.9,115,65+
+P1074,Other Conditions,32,Female,2025-08-27,2025-09-02,6,General Medicine,Emergency,Improved,21.8,124,18-35
+P1002,Other Conditions,52,Male,2025-08-29,2025-09-03,5,General Medicine,Routine,Recovered,37.2,108,51-65
+P1306,Hypertension,62,Male,2025-08-29,2025-08-31,2,Cardiology,Emergency,Recovered,34.7,165,51-65
+P1430,Diabetes,73,Male,2025-08-30,2025-09-04,5,Endocrinology,Emergency,Improved,30.4,134,65+
+P1157,Diabetes,52,Female,2025-08-31,2025-09-06,6,Endocrinology,Routine,Recovered,26.9,146,51-65
+P1301,Diabetes,40,Male,2025-08-31,2025-09-03,3,Endocrinology,Referral,Recovered,32.5,140,36-50
+P1402,Diabetes,49,Female,2025-09-01,2025-09-05,4,Endocrinology,Referral,Recovered,19.5,98,36-50
+P1026,Heart Conditions,58,Male,2025-09-02,2025-09-11,9,Cardiology,Routine,Recovered,25.8,111,51-65
+P1188,Diabetes,64,Female,2025-09-02,2025-09-05,3,Endocrinology,Emergency,Recovered,25.0,131,51-65
+P1410,Other Conditions,58,Female,2025-09-02,2025-09-07,5,General Medicine,Emergency,Recovered,19.8,134,51-65
+P1231,Other Conditions,22,Female,2025-09-03,2025-09-08,5,General Medicine,Emergency,Recovered,26.5,122,18-35
+P1030,Hypertension,74,Male,2025-09-05,2025-09-07,2,Cardiology,Referral,Recovered,30.1,161,65+
+P1302,Hypertension,48,Female,2025-09-05,2025-09-11,6,Cardiology,Emergency,Improved,27.5,134,36-50
+P1268,Other Conditions,26,Female,2025-09-05,2025-09-07,2,General Medicine,Emergency,Recovered,27.9,139,18-35
+P1375,Heart Conditions,77,Male,2025-09-06,2025-09-14,8,Cardiology,Routine,Referred,28.2,117,65+
+P1041,Hypertension,71,Male,2025-09-06,2025-09-08,2,Cardiology,Emergency,Recovered,27.6,118,65+
+P1106,Diabetes,69,Male,2025-09-07,2025-09-11,4,Endocrinology,Emergency,Recovered,25.2,133,65+
+P1334,Diabetes,65,Male,2025-09-07,2025-09-13,6,Endocrinology,Referral,Improved,27.0,120,51-65
+P1123,Other Conditions,30,Female,2025-09-08,2025-09-12,4,General Medicine,Emergency,Recovered,21.9,151,18-35
+P1462,Hypertension,70,Female,2025-09-09,2025-09-13,4,Cardiology,Referral,Recovered,37.0,134,65+
+P1380,Respiratory Conditions,15,Male,2025-09-10,2025-09-19,9,Pulmonology,Referral,Improved,26.6,125,0-17
+P1299,Respiratory Conditions,48,Female,2025-09-10,2025-09-20,10,Pulmonology,Referral,Recovered,24.3,111,36-50
+P1331,Other Conditions,16,Female,2025-09-10,2025-09-15,5,General Medicine,Emergency,Recovered,24.8,144,0-17
+P1244,Other Conditions,41,Female,2025-09-12,2025-09-18,6,General Medicine,Emergency,Improved,19.7,124,36-50
+P1216,Diabetes,50,Male,2025-09-12,2025-09-18,6,Endocrinology,Routine,Recovered,24.8,151,36-50
+P1496,Diabetes,33,Male,2025-09-12,2025-09-19,7,Endocrinology,Routine,Recovered,25.3,141,18-35
+P1144,Diabetes,64,Female,2025-09-13,2025-09-19,6,Endocrinology,Referral,Recovered,31.5,157,51-65
+P1084,Diabetes,61,Male,2025-09-13,2025-09-19,6,Endocrinology,Emergency,Recovered,30.1,105,51-65
+P1385,Diabetes,33,Female,2025-09-15,2025-09-20,5,Endocrinology,Routine,Recovered,27.3,113,18-35
+P1166,Other Conditions,45,Male,2025-09-15,2025-09-18,3,General Medicine,Routine,Recovered,26.0,153,36-50
+P1249,Hypertension,46,Female,2025-09-17,2025-09-20,3,Cardiology,Routine,Deceased,32.9,150,36-50
+P1506,Other Conditions,10,Male,2025-09-18,2025-09-22,4,General Medicine,Routine,Recovered,22.7,158,0-17
+P1394,Respiratory Conditions,14,Male,2025-09-18,2025-09-27,9,Pulmonology,Routine,Recovered,27.7,123,0-17
+P1294,Respiratory Conditions,20,Male,2025-09-19,2025-09-26,7,Pulmonology,Emergency,Improved,22.1,107,18-35
+P1265,Diabetes,79,Female,2025-09-19,2025-09-25,6,Endocrinology,Emergency,Recovered,30.7,109,65+
+P1332,Other Conditions,21,Male,2025-09-19,2025-09-23,4,General Medicine,Emergency,Recovered,21.0,160,18-35
+P1272,Other Conditions,38,Male,2025-09-19,2025-09-26,7,General Medicine,Emergency,Recovered,20.9,125,36-50
+P1089,Diabetes,56,Male,2025-09-20,2025-09-23,3,Endocrinology,Routine,Referred,34.9,122,51-65
+P1520,Diabetes,51,Male,2025-09-21,2025-09-24,3,Endocrinology,Referral,Improved,27.8,117,51-65
+P1457,Other Conditions,54,Female,2025-09-21,2025-09-24,3,General Medicine,Emergency,Improved,32.7,131,51-65
+P1052,Hypertension,48,Female,2025-09-21,2025-09-23,2,Cardiology,Routine,Recovered,34.7,148,36-50
+P1495,Other Conditions,68,Female,2025-09-23,2025-09-24,1,General Medicine,Emergency,Recovered,24.3,120,65+
+P1512,Hypertension,53,Male,2025-09-23,2025-09-29,6,Cardiology,Emergency,Referred,29.9,145,51-65
+P1480,Heart Conditions,71,Male,2025-09-23,2025-09-30,7,Cardiology,Emergency,Recovered,28.9,132,65+
+P1013,Heart Conditions,66,Male,2025-09-23,2025-10-01,8,Cardiology,Referral,Recovered,26.6,141,65+
+P1164,Hypertension,44,Female,2025-09-24,2025-09-26,2,Cardiology,Emergency,Recovered,26.5,116,36-50
+P1112,Respiratory Conditions,32,Male,2025-09-24,2025-09-27,3,Pulmonology,Routine,Recovered,26.7,141,18-35
+P1446,Other Conditions,1,Female,2025-09-26,2025-09-30,4,General Medicine,Routine,Recovered,22.3,125,0-17
+P1479,Hypertension,76,Male,2025-09-26,2025-09-30,4,Cardiology,Emergency,Deceased,23.1,139,65+
+P1271,Heart Conditions,58,Male,2025-09-27,2025-09-30,3,Cardiology,Routine,Recovered,23.4,137,51-65
+P1018,Other Conditions,65,Female,2025-09-27,2025-10-02,5,General Medicine,Emergency,Recovered,21.7,149,51-65
+P1391,Respiratory Conditions,95,Female,2025-09-28,2025-10-03,5,Pulmonology,Routine,Improved,28.4,134,65+
+P1503,Diabetes,54,Male,2025-09-29,2025-10-04,5,Endocrinology,Routine,Recovered,24.7,133,51-65
+P1238,Hypertension,46,Male,2025-09-29,2025-10-03,4,Cardiology,Emergency,Recovered,34.2,164,36-50
+P1039,Heart Conditions,66,Male,2025-09-30,2025-10-12,12,Cardiology,Emergency,Deceased,27.3,140,65+
+P1036,Respiratory Conditions,43,Male,2025-09-30,2025-10-05,5,Pulmonology,Referral,Recovered,20.7,133,36-50
+P1067,Hypertension,69,Female,2025-09-30,2025-10-05,5,Cardiology,Referral,Recovered,28.2,150,65+
+P1308,Hypertension,58,Male,2025-09-30,2025-10-03,3,Cardiology,Referral,Recovered,39.5,141,51-65
+P1472,Hypertension,55,Male,2025-10-01,2025-10-02,1,Cardiology,Emergency,Recovered,25.6,141,51-65
+P1523,Hypertension,65,Female,2025-10-01,2025-10-03,2,Cardiology,Referral,Improved,33.0,139,51-65
+P1010,Hypertension,72,Female,2025-10-03,2025-10-07,4,Cardiology,Emergency,Recovered,21.9,155,65+
+P1504,Other Conditions,30,Male,2025-10-03,2025-10-08,5,General Medicine,Routine,Improved,27.4,115,18-35
+P1425,Diabetes,25,Male,2025-10-04,2025-10-11,7,Endocrinology,Routine,Recovered,26.4,141,18-35
+P1364,Diabetes,50,Male,2025-10-04,2025-10-12,8,Endocrinology,Emergency,Recovered,28.8,159,36-50
+P1252,Heart Conditions,49,Male,2025-10-05,2025-10-16,11,Cardiology,Routine,Improved,29.5,134,36-50
+P1121,Other Conditions,49,Female,2025-10-05,2025-10-08,3,General Medicine,Referral,Recovered,18.7,153,36-50
+P1361,Hypertension,48,Female,2025-10-05,2025-10-07,2,Cardiology,Routine,Improved,24.5,136,36-50
+P1135,Diabetes,77,Male,2025-10-05,2025-10-09,4,Endocrinology,Routine,Deceased,29.0,125,65+
+P1340,Diabetes,45,Male,2025-10-07,2025-10-13,6,Endocrinology,Routine,Recovered,32.0,112,36-50
+P1280,Hypertension,76,Male,2025-10-09,2025-10-14,5,Cardiology,Routine,Recovered,25.4,126,65+
+P1354,Hypertension,65,Male,2025-10-09,2025-10-12,3,Cardiology,Routine,Referred,29.6,127,51-65
+P1235,Other Conditions,42,Male,2025-10-09,2025-10-10,1,General Medicine,Referral,Improved,30.2,146,36-50
+P1124,Diabetes,75,Male,2025-10-10,2025-10-13,3,Endocrinology,Emergency,Recovered,35.6,108,65+
+P1536,Hypertension,52,Female,2025-10-11,2025-10-14,3,Cardiology,Emergency,Recovered,20.5,151,51-65
+P1409,Heart Conditions,57,Female,2025-10-11,2025-10-19,8,Cardiology,Emergency,Improved,21.2,114,51-65
+P1329,Diabetes,55,Male,2025-10-12,2025-10-21,9,Endocrinology,Emergency,Recovered,30.5,99,51-65
+P1474,Diabetes,60,Female,2025-10-12,2025-10-17,5,Endocrinology,Emergency,Referred,23.2,133,51-65
+P1241,Heart Conditions,70,Female,2025-10-12,2025-10-17,5,Cardiology,Emergency,Improved,25.8,134,65+
+P1359,Diabetes,56,Male,2025-10-12,2025-10-14,2,Endocrinology,Emergency,Improved,32.7,121,51-65
+P1471,Hypertension,70,Male,2025-10-13,2025-10-18,5,Cardiology,Emergency,Improved,21.7,157,65+
+P1247,Hypertension,55,Male,2025-10-13,2025-10-17,4,Cardiology,Routine,Recovered,25.9,124,51-65
+P1068,Other Conditions,44,Female,2025-10-14,2025-10-20,6,General Medicine,Routine,Improved,25.7,169,36-50
+P1317,Diabetes,65,Female,2025-10-14,2025-10-20,6,Endocrinology,Referral,Improved,31.0,108,51-65
+P1517,Diabetes,59,Male,2025-10-14,2025-10-17,3,Endocrinology,Routine,Recovered,25.0,122,51-65
+P1007,Other Conditions,66,Female,2025-10-14,2025-10-15,1,General Medicine,Emergency,Referred,24.7,122,65+
+P1168,Hypertension,72,Female,2025-10-15,2025-10-18,3,Cardiology,Routine,Improved,26.4,138,65+
+P1436,Diabetes,34,Male,2025-10-15,2025-10-20,5,Endocrinology,Routine,Recovered,30.3,140,18-35
+P1452,Hypertension,46,Male,2025-10-15,2025-10-20,5,Cardiology,Emergency,Improved,29.9,187,36-50
+P1291,Other Conditions,18,Male,2025-10-17,2025-10-19,2,General Medicine,Referral,Referred,29.5,127,18-35
+P1211,Other Conditions,64,Female,2025-10-17,2025-10-20,3,General Medicine,Routine,Referred,22.4,131,51-65
+P1284,Heart Conditions,75,Female,2025-10-17,2025-10-20,3,Cardiology,Emergency,Recovered,20.3,140,65+
+P1116,Respiratory Conditions,41,Female,2025-10-18,2025-10-25,7,Pulmonology,Referral,Recovered,26.4,125,36-50
+P1269,Hypertension,71,Female,2025-10-18,2025-10-26,8,Cardiology,Emergency,Recovered,33.1,136,65+
+P1125,Hypertension,63,Female,2025-10-18,2025-10-20,2,Cardiology,Emergency,Referred,24.0,144,51-65
+P1427,Respiratory Conditions,80,Male,2025-10-20,2025-10-24,4,Pulmonology,Routine,Improved,29.1,146,65+
+P1392,Hypertension,39,Male,2025-10-20,2025-10-28,8,Cardiology,Routine,Recovered,23.8,140,36-50
+P1398,Respiratory Conditions,49,Female,2025-10-20,2025-10-28,8,Pulmonology,Routine,Recovered,20.6,133,36-50
+P1347,Diabetes,62,Female,2025-10-21,2025-10-27,6,Endocrinology,Referral,Improved,21.2,130,51-65
+P1142,Heart Conditions,71,Male,2025-10-21,2025-10-27,6,Cardiology,Emergency,Improved,33.9,103,65+
+P1466,Hypertension,56,Female,2025-10-23,2025-11-01,9,Cardiology,Emergency,Deceased,30.2,120,51-65
+P1073,Respiratory Conditions,50,Female,2025-10-23,2025-10-31,8,Pulmonology,Emergency,Improved,32.8,130,36-50
+P1253,Hypertension,54,Female,2025-10-24,2025-10-30,6,Cardiology,Referral,Improved,32.4,148,51-65
+P1161,Other Conditions,52,Male,2025-10-24,2025-10-26,2,General Medicine,Routine,Recovered,26.5,121,51-65
+P1230,Other Conditions,49,Male,2025-10-25,2025-10-31,6,General Medicine,Emergency,Improved,33.5,135,36-50
+P1461,Hypertension,51,Male,2025-10-25,2025-10-31,6,Cardiology,Emergency,Recovered,26.9,149,51-65
+P1202,Diabetes,52,Male,2025-10-25,2025-11-01,7,Endocrinology,Routine,Recovered,29.5,121,51-65
+P1246,Other Conditions,58,Female,2025-10-27,2025-10-29,2,General Medicine,Routine,Recovered,32.1,104,51-65
+P1215,Other Conditions,34,Female,2025-10-27,2025-10-31,4,General Medicine,Referral,Referred,21.5,127,18-35
+P1038,Hypertension,52,Male,2025-10-27,2025-10-30,3,Cardiology,Routine,Recovered,33.9,128,51-65
+P1184,Diabetes,51,Female,2025-10-28,2025-10-30,2,Endocrinology,Routine,Recovered,30.6,128,51-65
+P1514,Other Conditions,43,Female,2025-10-29,2025-11-01,3,General Medicine,Routine,Recovered,31.2,121,36-50
+P1526,Hypertension,64,Male,2025-10-30,2025-11-03,4,Cardiology,Emergency,Recovered,32.8,146,51-65
+P1149,Diabetes,77,Female,2025-10-30,2025-11-06,7,Endocrinology,Emergency,Recovered,32.4,157,65+
+P1310,Diabetes,61,Female,2025-10-31,2025-11-07,7,Endocrinology,Emergency,Recovered,28.1,110,51-65
+P1012,Diabetes,78,Female,2025-10-31,2025-11-03,3,Endocrinology,Routine,Deceased,30.1,99,65+
+P1500,Other Conditions,45,Male,2025-10-31,2025-11-08,8,General Medicine,Routine,Recovered,28.2,140,36-50
+P1201,Hypertension,42,Male,2025-11-01,2025-11-08,7,Cardiology,Routine,Referred,32.1,167,36-50
+P1111,Hypertension,84,Male,2025-11-01,2025-11-03,2,Cardiology,Emergency,Deceased,28.6,130,65+
+P1174,Respiratory Conditions,77,Female,2025-11-02,2025-11-06,4,Pulmonology,Emergency,Recovered,29.4,116,65+
+P1173,Respiratory Conditions,32,Female,2025-11-03,2025-11-06,3,Pulmonology,Routine,Recovered,26.6,123,18-35
+P1008,Respiratory Conditions,13,Female,2025-11-04,2025-11-09,5,Pulmonology,Routine,Recovered,27.6,111,0-17
+P1023,Other Conditions,35,Female,2025-11-04,2025-11-08,4,General Medicine,Routine,Recovered,18.4,110,18-35
+P1527,Other Conditions,73,Female,2025-11-05,2025-11-10,5,General Medicine,Routine,Recovered,32.3,136,65+
+P1441,Respiratory Conditions,60,Male,2025-11-05,2025-11-08,3,Pulmonology,Emergency,Recovered,27.9,128,51-65
+P1387,Respiratory Conditions,52,Male,2025-11-05,2025-11-07,2,Pulmonology,Referral,Recovered,18.9,124,51-65
+P1357,Hypertension,62,Female,2025-11-06,2025-11-10,4,Cardiology,Routine,Recovered,31.1,163,51-65
+P1449,Hypertension,47,Female,2025-11-06,2025-11-10,4,Cardiology,Routine,Improved,28.8,146,36-50
+P1389,Hypertension,78,Male,2025-11-07,2025-11-12,5,Cardiology,Emergency,Recovered,29.8,146,65+
+P1487,Heart Conditions,58,Male,2025-11-08,2025-11-15,7,Cardiology,Routine,Recovered,24.7,129,51-65
+P1537,Diabetes,50,Male,2025-11-08,2025-11-15,7,Endocrinology,Emergency,Improved,39.1,127,36-50
+P1508,Diabetes,65,Male,2025-11-09,2025-11-12,3,Endocrinology,Emergency,Recovered,26.2,110,51-65
+P1152,Heart Conditions,65,Female,2025-11-09,2025-11-16,7,Cardiology,Referral,Recovered,21.5,142,51-65
+P1233,Respiratory Conditions,26,Male,2025-11-10,2025-11-16,6,Pulmonology,Routine,Deceased,31.1,97,18-35
+P1435,Diabetes,92,Male,2025-11-10,2025-11-16,6,Endocrinology,Referral,Improved,28.3,111,65+
+P1183,Hypertension,45,Female,2025-11-11,2025-11-15,4,Cardiology,Emergency,Recovered,24.5,148,36-50
+P1047,Hypertension,75,Female,2025-11-12,2025-11-15,3,Cardiology,Emergency,Recovered,31.8,124,65+
+P1127,Other Conditions,32,Female,2025-11-12,2025-11-14,2,General Medicine,Referral,Improved,22.5,126,18-35
+P1099,Hypertension,52,Male,2025-11-13,2025-11-16,3,Cardiology,Routine,Recovered,31.5,180,51-65
+P1407,Hypertension,35,Female,2025-11-13,2025-11-21,8,Cardiology,Emergency,Improved,35.6,134,18-35
+P1351,Other Conditions,26,Female,2025-11-13,2025-11-15,2,General Medicine,Routine,Recovered,33.7,122,18-35
+P1372,Respiratory Conditions,34,Male,2025-11-13,2025-11-22,9,Pulmonology,Referral,Improved,24.3,125,18-35
+P1486,Respiratory Conditions,61,Female,2025-11-13,2025-11-15,2,Pulmonology,Emergency,Referred,20.9,135,51-65
+P1137,Respiratory Conditions,36,Male,2025-11-14,2025-11-20,6,Pulmonology,Routine,Recovered,33.0,142,36-50
+P1220,Heart Conditions,56,Female,2025-11-14,2025-11-26,12,Cardiology,Routine,Improved,26.7,126,51-65
+P1178,Hypertension,41,Female,2025-11-16,2025-11-22,6,Cardiology,Emergency,Recovered,25.2,146,36-50
+P1195,Other Conditions,67,Male,2025-11-16,2025-11-17,1,General Medicine,Routine,Recovered,16.7,134,65+
+P1314,Hypertension,59,Female,2025-11-16,2025-11-17,1,Cardiology,Emergency,Recovered,29.8,138,51-65
+P1119,Other Conditions,62,Male,2025-11-17,2025-11-20,3,General Medicine,Emergency,Recovered,25.9,115,51-65
+P1232,Respiratory Conditions,1,Female,2025-11-17,2025-11-22,5,Pulmonology,Emergency,Improved,23.9,106,0-17
+P1029,Hypertension,60,Female,2025-11-19,2025-11-21,2,Cardiology,Referral,Recovered,33.4,167,51-65
+P1415,Hypertension,71,Male,2025-11-20,2025-11-24,4,Cardiology,Routine,Recovered,32.5,162,65+
+P1434,Other Conditions,40,Female,2025-11-21,2025-11-22,1,General Medicine,Referral,Recovered,24.8,151,36-50
+P1327,Respiratory Conditions,38,Male,2025-11-21,2025-11-29,8,Pulmonology,Referral,Recovered,33.6,113,36-50
+P1182,Diabetes,34,Female,2025-11-22,2025-11-28,6,Endocrinology,Referral,Recovered,31.1,139,18-35
+P1460,Respiratory Conditions,45,Male,2025-11-23,2025-11-27,4,Pulmonology,Routine,Recovered,17.2,130,36-50
+P1477,Heart Conditions,54,Male,2025-11-25,2025-12-02,7,Cardiology,Emergency,Improved,20.4,113,51-65
+P1488,Diabetes,54,Male,2025-11-26,2025-12-02,6,Endocrinology,Routine,Referred,29.1,124,51-65
+P1034,Respiratory Conditions,26,Female,2025-11-28,2025-12-08,10,Pulmonology,Emergency,Improved,22.0,132,18-35
+P1176,Respiratory Conditions,35,Male,2025-11-28,2025-11-30,2,Pulmonology,Emergency,Improved,28.2,151,18-35
+P1373,Other Conditions,44,Male,2025-11-28,2025-11-30,2,General Medicine,Routine,Improved,32.3,131,36-50
+P1005,Heart Conditions,67,Female,2025-11-28,2025-12-03,5,Cardiology,Routine,Recovered,22.1,114,65+
+P1277,Respiratory Conditions,36,Female,2025-11-28,2025-12-02,4,Pulmonology,Emergency,Improved,24.0,120,36-50
+P1298,Diabetes,65,Female,2025-11-28,2025-12-06,8,Endocrinology,Referral,Recovered,17.5,137,51-65
+P1377,Hypertension,56,Female,2025-11-28,2025-12-01,3,Cardiology,Routine,Improved,27.8,160,51-65
+P1141,Hypertension,67,Female,2025-11-30,2025-12-02,2,Cardiology,Emergency,Improved,36.1,147,65+
+P1006,Hypertension,33,Male,2025-11-30,2025-12-02,2,Cardiology,Emergency,Recovered,27.7,158,18-35
+P1120,Heart Conditions,65,Male,2025-12-01,2025-12-07,6,Cardiology,Emergency,Recovered,29.5,114,51-65
+P1209,Hypertension,56,Female,2025-12-01,2025-12-06,5,Cardiology,Referral,Improved,29.2,169,51-65
+P1194,Hypertension,54,Male,2025-12-02,2025-12-08,6,Cardiology,Emergency,Recovered,17.7,113,51-65
+P1383,Hypertension,56,Male,2025-12-04,2025-12-08,4,Cardiology,Routine,Improved,18.3,135,51-65
+P1355,Respiratory Conditions,28,Male,2025-12-05,2025-12-11,6,Pulmonology,Emergency,Improved,24.1,132,18-35
+P1136,Diabetes,41,Male,2025-12-05,2025-12-13,8,Endocrinology,Routine,Improved,42.1,109,36-50
+P1309,Respiratory Conditions,53,Male,2025-12-06,2025-12-19,13,Pulmonology,Routine,Recovered,30.0,122,51-65
+P1167,Respiratory Conditions,1,Male,2025-12-07,2025-12-14,7,Pulmonology,Routine,Recovered,27.7,101,0-17
+P1250,Hypertension,59,Male,2025-12-09,2025-12-10,1,Cardiology,Routine,Improved,24.4,146,51-65
+P1426,Other Conditions,59,Male,2025-12-10,2025-12-15,5,General Medicine,Emergency,Recovered,26.5,131,51-65
+P1352,Respiratory Conditions,40,Male,2025-12-11,2025-12-17,6,Pulmonology,Routine,Recovered,27.0,142,36-50
+P1431,Hypertension,60,Male,2025-12-11,2025-12-16,5,Cardiology,Emergency,Recovered,27.5,149,51-65
+P1049,Hypertension,64,Female,2025-12-11,2025-12-15,4,Cardiology,Referral,Improved,26.6,141,51-65
+P1003,Respiratory Conditions,80,Male,2025-12-13,2025-12-19,6,Pulmonology,Routine,Recovered,24.8,120,65+
+P1221,Hypertension,50,Female,2025-12-13,2025-12-19,6,Cardiology,Routine,Improved,24.2,131,36-50
+P1105,Respiratory Conditions,28,Male,2025-12-14,2025-12-19,5,Pulmonology,Emergency,Recovered,20.6,144,18-35
+P1311,Other Conditions,53,Female,2025-12-17,2025-12-22,5,General Medicine,Routine,Recovered,19.2,121,51-65
+P1369,Hypertension,60,Female,2025-12-17,2025-12-23,6,Cardiology,Emergency,Deceased,34.3,164,51-65
+P1322,Diabetes,59,Male,2025-12-18,2025-12-22,4,Endocrinology,Routine,Recovered,28.9,160,51-65
+P1155,Other Conditions,37,Male,2025-12-19,2025-12-23,4,General Medicine,Emergency,Recovered,20.6,106,36-50
+P1171,Hypertension,59,Male,2025-12-19,2025-12-26,7,Cardiology,Routine,Recovered,22.4,130,51-65
+P1395,Diabetes,64,Female,2025-12-20,2025-12-26,6,Endocrinology,Referral,Improved,25.4,134,51-65
+P1054,Diabetes,49,Male,2025-12-20,2025-12-27,7,Endocrinology,Routine,Improved,31.6,127,36-50
+P1473,Diabetes,45,Male,2025-12-21,2025-12-30,9,Endocrinology,Routine,Improved,29.5,148,36-50
+P1411,Respiratory Conditions,62,Female,2025-12-22,2025-12-28,6,Pulmonology,Emergency,Recovered,30.8,129,51-65
+P1122,Heart Conditions,62,Male,2025-12-23,2026-01-04,12,Cardiology,Referral,Recovered,26.6,110,51-65
+P1087,Diabetes,57,Female,2025-12-23,2025-12-29,6,Endocrinology,Emergency,Referred,22.8,154,51-65
+P1103,Hypertension,67,Female,2025-12-24,2025-12-26,2,Cardiology,Emergency,Recovered,26.9,130,65+
+P1276,Hypertension,58,Female,2025-12-25,2026-01-03,9,Cardiology,Emergency,Improved,30.2,155,51-65
+P1344,Hypertension,45,Female,2025-12-26,2025-12-28,2,Cardiology,Routine,Recovered,30.4,136,36-50
+P1065,Respiratory Conditions,1,Female,2025-12-27,2025-12-31,4,Pulmonology,Routine,Recovered,30.2,116,0-17
+P1143,Hypertension,85,Female,2025-12-27,2025-12-28,1,Cardiology,Referral,Improved,22.0,143,65+
+P1445,Hypertension,69,Female,2025-12-29,2026-01-04,6,Cardiology,Emergency,Recovered,23.5,166,65+
+P1342,Respiratory Conditions,57,Male,2025-12-29,2026-01-03,5,Pulmonology,Emergency,Improved,15.0,148,51-65
+P1059,Heart Conditions,55,Male,2025-12-30,2026-01-09,10,Cardiology,Referral,Recovered,28.6,112,51-65
+P1464,Other Conditions,68,Female,2025-12-30,2026-01-01,2,General Medicine,Emergency,Recovered,24.8,94,65+
