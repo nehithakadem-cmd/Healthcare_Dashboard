@@ -1,7 +1,0 @@
-voila
-pandas
-numpy
-matplotlib
-seaborn
-ipywidgets
-plotly
